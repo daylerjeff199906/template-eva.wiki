@@ -12,3 +12,12 @@ Este componente es ideal para páginas que requieren una disposición con una ba
  Requerido: Sí
 * **asidePosition** ('left' | 'right'): Define si la barra lateral se posiciona a la izquierda o a la derecha del contenido principal.
   Predeterminado: 'left'
+
+### Ejemplo de uso
+`<LayoutAsideSection`
+ `aside={<NavigationMenu />}`
+ `asidePosition="right"`
+`>`
+ `<ContentArea />`
+`</LayoutAsideSection>`
+
