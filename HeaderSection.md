@@ -25,5 +25,21 @@ Este componente es útil cuando se necesita un encabezado consistente en varias 
 `};`
 
 ### Props
-
+* title (string): Título principal que se muestra en la sección del encabezado. 
+  Predeterminado: 'Header Section'
+* subtitle (string): Subtítulo que se muestra debajo del título principal.
+  Predeterminado: 'Subtitle'
+* showBackButton (boolean): Si es true, muestra un botón de retroceso que lleva al usuario a la página anterior.
+  Predeterminado: false
+* disableAddButton (boolean): Si es true, deshabilita el botón de agregar nuevo elemento.
+  Predeterminado: false
+* labelAddButton (string): Etiqueta del botón de agregar nuevo elemento.
+  Predeterminado: 'Create'
+* hrefAddButton (string): URL de redirección del botón de agregar nuevo elemento.
+  Predeterminado: '/'
+* renderLeftSection (React.ReactNode): Componente o elementos adicionales que se muestran en la sección izquierda, al lado del título y subtítulo.
+  Predeterminado: null
+* renderRightSection (React.ReactNode): Componente o elementos adicionales que se muestran en la sección derecha, junto al botón de agregar nuevo 
+  elemento.
+  Predeterminado: null
 
