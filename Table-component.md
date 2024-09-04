@@ -1,9 +1,19 @@
 
 ---
 
-## Descripción del Componente `DataTable`
+## Componente `DataTable`
 
 Este `DataTable` está compuesto por varios módulos reutilizables diseñados para gestionar y mostrar datos en una tabla de manera eficiente en una aplicación de React. Utiliza la biblioteca `@tanstack/react-table` para gestionar la tabla y otras bibliotecas como `@radix-ui/react-icons` y componentes personalizados para crear una interfaz rica y funcional.
+
+### Instalación
+
+```bash
+npx shadcn@latest add table
+```
+
+```bash
+npm install @tanstack/react-table
+```
 
 ### Módulos y Componentes
 
@@ -371,5 +381,6 @@ export default async function DemoPage() {
 
 ### Documentación de referencia
 
+* [Shadcn table component](https://ui.shadcn.com/docs/components/table)
 * [Shadcn data table component](https://ui.shadcn.com/docs/components/data-table)
 * [Tanstack table](https://tanstack.com/table/v8)
