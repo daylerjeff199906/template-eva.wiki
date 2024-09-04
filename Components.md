@@ -1,3 +1,0 @@
-``Components
-- NavBar
-- HeaderSection
